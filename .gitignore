@@ -1,0 +1,14 @@
+# Mac
+.DS_Store
+
+# Build outputs
+bridge
+*.o
+*.out
+a.out
+
+# Debug
+*.dSYM/
+
+# Editors
+.vscode/
